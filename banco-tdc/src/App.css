@@ -1,0 +1,98 @@
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* TARJETA */
+.card {
+  width: 300px;
+  height: 180px;
+  border-radius: 15px;
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card.red {
+  background: #c0392b;
+}
+
+.card.gold {
+  background: goldenrod;
+}
+
+.card.platino {
+  background: linear-gradient(45deg, silver, gold);
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.card-number {
+  letter-spacing: 2px;
+}
+
+.card-name {
+  font-size: 14px;
+}
+
+.card-balance {
+  font-size: 18px;
+}
+
+/* FORM */
+.form {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* GENERO */
+.genero.hombre {
+  box-shadow: 0 0 10px blue;
+}
+
+.genero.mujer {
+  box-shadow: 0 0 10px pink;
+}
+
+.genero.otro {
+  box-shadow: 0 0 10px black;
+}
+
+/* ERROR */
+.error {
+  border: 2px solid red;
+  color: red;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
